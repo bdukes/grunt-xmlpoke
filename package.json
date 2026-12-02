@@ -39,6 +39,6 @@
   },
   "dependencies": {
     "@xmldom/xmldom": "~0.9.10",
-    "xpath": "~0.0.34"
+    "xpath": "~0.1.0"
   }
 }
