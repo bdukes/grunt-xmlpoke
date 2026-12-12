@@ -376,3 +376,4 @@ In lieu of a formal styleguide, take care to maintain the existing coding style.
 - 1.0.3 &mdash; Bump dependencies (see [xmldom 0.9.9 release notes](https://github.com/xmldom/xmldom/releases/tag/0.9.9))
 - 1.0.4 &mdash; Bump dependencies (see [xmldom 0.9.10 release notes](https://github.com/xmldom/xmldom/releases/tag/0.9.10))
 - 1.0.5 &mdash; Bump dependencies (see [xmldom 0.9.11 release notes](https://github.com/xmldom/xmldom/releases/tag/0.9.11))
+- 1.0.6 &mdash; Bump dependencies (see [xpath 0.1.0 release notes](https://github.com/goto100/xpath/blob/v0.1.0/CHANGELOG.md#010))
